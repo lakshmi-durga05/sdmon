@@ -29,6 +29,7 @@
     "nodemailer": "^6.9.15",
     "twilio": "^4.23.0",
     "ws": "^8.18.0",
-    "kafkajs": "^2.2.4"
+    "kafkajs": "^2.2.4",
+    "prom-client": "^15.1.3"
   }
 }
